@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Annamma Devi Temple, Bengaluru | VTU AICTE Activity Blog</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2328;
+      --muted: #5d6673;
+      --accent: #b5312d;
+      --accent-dark: #7e211f;
+      --gold: #c58b26;
+      --paper: #fffaf1;
+      --panel: #ffffff;
+      --line: #ead9bb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fff8ea 0%, #fffdf8 42%, #f7efe2 100%);
+      line-height: 1.7;
+    }
+
+    .hero {
+      min-height: 82vh;
+      display: grid;
+      align-items: end;
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(23, 16, 11, 0.12), rgba(23, 16, 11, 0.72)),
+        url("annamma-temple-facade.png") center / cover no-repeat;
+      color: white;
+      padding: 44px 20px;
+    }
+
+    .hero-inner,
+    main {
+      width: min(980px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .kicker {
+      margin: 0 0 12px;
+      color: #ffe3a7;
+      font: 700 0.82rem/1.3 Arial, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 840px;
+      margin: 0;
+      font-size: clamp(2.45rem, 8vw, 5.5rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 22px 0 0;
+      font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+      color: #fff7e7;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    .meta-strip span {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.13);
+      padding: 7px 11px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+
+    main {
+      padding: 42px 0 64px;
+    }
+
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 42px rgba(107, 75, 33, 0.12);
+    }
+
+    section {
+      padding: clamp(24px, 4vw, 42px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child {
+      border-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--accent-dark);
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      line-height: 1.15;
+    }
+
+    p {
+      margin: 0 0 18px;
+      font-size: 1.08rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .lead {
+      font-size: clamp(1.18rem, 2vw, 1.38rem);
+      color: #34302a;
+    }
+
+    .image-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 26px 0 4px;
+    }
+
+    figure {
+      margin: 0;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+
+    figcaption {
+      padding: 10px 12px;
+      color: var(--muted);
+      font: 0.92rem/1.45 Arial, sans-serif;
+    }
+
+    .note {
+      border-left: 5px solid var(--gold);
+      background: #fff6df;
+      padding: 18px 20px;
+      margin: 24px 0 0;
+      color: #3e372c;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .fact {
+      border: 1px solid var(--line);
+      background: #fffdf8;
+      padding: 16px;
+      min-height: 120px;
+    }
+
+    .fact strong {
+      display: block;
+      color: var(--accent);
+      font-family: Arial, sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .author {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(260px, 0.95fr);
+      gap: 26px;
+      align-items: center;
+      background: #2b211b;
+      color: #fff8ea;
+    }
+
+    .author h2 {
+      color: #ffd184;
+    }
+
+    .author p {
+      color: #fff3df;
+    }
+
+    .author figure {
+      border-color: rgba(255, 255, 255, 0.18);
+      background: #19130f;
+    }
+
+    .author figure img {
+      aspect-ratio: 3 / 4;
+      object-position: center;
+    }
+
+    .author figcaption {
+      color: #ead8bd;
+    }
+
+    .sources {
+      font-family: Arial, sans-serif;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .sources a {
+      color: var(--accent-dark);
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        min-height: 76vh;
+      }
+
+      .image-row,
+      .facts,
+      .author {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="kicker">VTU University AICTE Activity Blog</p>
+      <h1>Sri Annamma Devi Temple</h1>
+      <p class="subtitle">A historical and cultural visit to the shrine on Subedar Chatram Road, Gandhi Nagar, Bengaluru 560009.</p>
+      <div class="meta-strip" aria-label="Blog details">
+        <span>Prepared by Thejas Arvind</span>
+        <span>Indian History Activity</span>
+        <span>Bengaluru, Karnataka</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section>
+        <p class="lead">
+          In the middle of Bengaluru's busy Gandhi Nagar and Majestic area, Sri Annamma Devi Temple stands as a living reminder that history is not only found in forts, palaces, and inscriptions. It also survives in everyday worship, local festivals, family traditions, and the memories carried by devotees.
+        </p>
+        <p>
+          The temple is located on Subedar Chatram Road, a central part of the city that connects markets, bus routes, railway movement, small businesses, and old neighbourhood life. Because of this location, the shrine feels closely tied to the rhythm of Bengaluru itself. People arrive for darshan, offerings, vows, and festivals while the city continues moving around them.
+        </p>
+        <div class="facts">
+          <div class="fact">
+            <strong>Temple</strong>
+            Sri Annamma Devi Temple
+          </div>
+          <div class="fact">
+            <strong>Location</strong>
+            Subedar Chatram Road, Gandhi Nagar, Bengaluru 560009
+          </div>
+          <div class="fact">
+            <strong>Activity</strong>
+            VTU AICTE Indian History blog by Thejas Arvind
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Who Is Annamma Devi?</h2>
+        <p>
+          Annamma Devi is widely respected in Bengaluru as a protective mother goddess and local guardian deity. In local tradition, she is associated with courage, purity, protection, and care for the people of the city. Devotees often approach her not as a distant historical figure, but as a living divine presence who protects households, travellers, workers, and communities.
+        </p>
+        <p>
+          The worship of such local deities is an important part of Indian history. It shows how religion in India developed through both great pan-Indian traditions and local village or city-based practices. Annamma Devi's importance in Bengaluru reflects this layered history, where folk belief, temple worship, Kannada culture, and urban identity meet.
+        </p>
+        <div class="note">
+          Local histories of Annamma Devi are often preserved through oral tradition. For that reason, dates and legends may vary, but the cultural importance of the goddess in Bengaluru remains strong.
+        </div>
+      </section>
+
+      <section>
+        <h2>Historical Importance In Bengaluru</h2>
+        <p>
+          Bengaluru was shaped by many historical forces: the Vijayanagara period, the legacy of Nadaprabhu Kempegowda, trade routes, cantonment expansion, and later modern urban growth. In this larger history, temples like Sri Annamma Devi Temple show how sacred places helped communities stay connected to identity and belonging.
+        </p>
+        <p>
+          The Majestic and Gandhi Nagar region is now known for transport, cinema halls, hotels, markets, and constant movement. Yet the presence of a temple in this area reminds visitors that Bengaluru's public spaces are not only commercial. They are also cultural landscapes where devotion, memory, language, and public life exist together.
+        </p>
+        <div class="image-row">
+          <figure>
+            <img src="annamma-temple-interior.png" alt="Interior view of Sri Annamma Devi Temple with devotees and trident">
+            <figcaption>Inside the temple, the sacred space is filled with colour, lamps, flowers, and devotional movement.</figcaption>
+          </figure>
+          <figure>
+            <img src="annamma-temple-entrance.png" alt="Entrance view of Sri Annamma Devi Temple in Bengaluru">
+            <figcaption>The temple entrance shows the traditional visual language of South Indian shrine architecture.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Architecture And Atmosphere</h2>
+        <p>
+          The temple facade is richly decorated with sculptural figures, bright colours, and a central shrine composition. The use of red, yellow, green, and blue gives the temple a festive appearance even on an ordinary day. Bells, railings, lamps, flower garlands, and the trishula create a strong devotional atmosphere.
+        </p>
+        <p>
+          Unlike large monumental temples that are visited mainly as heritage sites, this temple feels active and intimate. Devotees stand close to the sanctum, children sit with families, and offerings are made in a continuous flow. This makes the temple valuable for understanding lived Indian history: the past is not silent here; it is practiced.
+        </p>
+      </section>
+
+      <section>
+        <h2>Festivals And Community Life</h2>
+        <p>
+          The annual Annamma Jatre is an important part of the goddess's public worship in Bengaluru. A jatre is not only a religious event; it is also a social gathering where neighbourhoods, families, traders, and devotees come together. Such festivals preserve music, ritual, food practices, vows, decorations, processions, and local memory.
+        </p>
+        <p>
+          Through these celebrations, the temple becomes more than a place of prayer. It becomes a community centre where Bengaluru's older cultural identity can still be seen within the modern city. For students of history, this is important because it proves that heritage can be studied not only through books, but also through field visits and observation.
+        </p>
+      </section>
+
+      <section class="author">
+        <div>
+          <h2>Field Visit By Thejas Arvind</h2>
+          <p>
+            This blog was prepared for a VTU University AICTE activity by Thejas Arvind after visiting Sri Annamma Devi Temple on Subedar Chatram Road, Gandhi Nagar, Bengaluru. The visit helped connect classroom learning with direct observation of a historical and devotional site.
+          </p>
+          <p>
+            Standing at the temple entrance shows how the shrine belongs to everyday Bengaluru. The temple is surrounded by crowds, movement, and city life, yet it continues to offer a sacred space for faith and cultural continuity.
+          </p>
+        </div>
+        <figure>
+          <img src="thejas-arvind-field-visit.png" alt="Thejas Arvind during the field visit to Sri Annamma Devi Temple">
+          <figcaption>Thejas Arvind during the field visit at Sri Annamma Devi Temple, Bengaluru.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Conclusion</h2>
+        <p>
+          Sri Annamma Devi Temple is an important cultural landmark in Bengaluru because it connects devotion, local history, and community identity. Its location in Gandhi Nagar makes it part of the city's daily life, while its worship traditions connect Bengaluru to older forms of local goddess worship in Karnataka.
+        </p>
+        <p>
+          For an Indian history activity, the temple teaches a valuable lesson: heritage is not limited to ancient monuments. It can also be found in active temples, oral traditions, festivals, and the faith of ordinary people who keep history alive through practice.
+        </p>
+      </section>
+
+      <section class="sources">
+        <h2>Sources Consulted</h2>
+        <p>
+          Times of India report on Annamma as Bengaluru's presiding/patron deity and the Annamma Jatre tradition:
+          <a href="https://timesofindia.indiatimes.com/city/bengaluru/i-bow-at-the-feet-of-annamma-prime-minister-narendra-modi/articleshow/123222434.cms">I bow at the feet of Annamma</a>.
+          General historical context on Bengaluru and Kempegowda was cross-checked with public reference material on Kempegowda's role in Bengaluru's development.
+        </p>
+        <p>
+          Photographs used in this blog were provided from the field visit.
+        </p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
